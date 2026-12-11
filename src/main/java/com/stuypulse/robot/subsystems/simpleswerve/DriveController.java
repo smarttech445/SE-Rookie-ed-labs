@@ -4,27 +4,28 @@
 /**************************************************************/
 package com.stuypulse.robot.subsystems.simpleswerve;
 
-public class DriveController { // Remember to make this use checkable!
+public class DriveController {
     private double x;
     private double y;
-
-    public DriveController() {
-        // fill this out
+    
+    public DriveController(double x, double y) {
+        this.x = x;
+        this.y = y;
     }
 
     public double getX() {
-        return 0.0; // placeholder, fill this out
+        return x;
     }
 
     public void setX(double newX) {
-        // fill this out
+        x = newX;
     }
 
     public double getY() {
-        return 0.0; // placeholder, fill this out
+        return y;
     }
 
     public void setY(double newY) {
-        // fill this out
+        y = newY;
     }
 }
