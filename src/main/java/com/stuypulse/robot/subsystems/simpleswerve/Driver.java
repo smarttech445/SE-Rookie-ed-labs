@@ -11,14 +11,16 @@ public class Driver {
     private TurnController turnC;
 
     public Driver() {
-        DriveController driveC = new DriveController();
-        TurnController turnC = new TurnController();
+        driveC = new DriveController();
+        turnC = new TurnController();
     }
 
     public void advance() {
-        driveC.setX(positions[posNumber][0]);
-        driveC.setY(positions[posNumber][1]);
-        turnC.setAngleDegrees(positions[posNumber][2]);
-        posNumber++;
+        if (posNumber < positions.length) {
+            driveC.setX(positions[posNumber][0]);
+            driveC.setY(positions[posNumber][1]);
+            turnC.setAngleDegrees(positions[posNumber][2]);
+            posNumber++;
+        }
     }
 }
